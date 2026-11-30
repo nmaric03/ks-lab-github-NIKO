@@ -155,3 +155,20 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+
+# direktoriji
+build/*
+dist/
+# ekstenzije
+*.log
+*.tmp
+# datoteke koje počinju s "local."
+local.*
+# skriveni direktoriji samo u rootu repozitorija
+/.vscode/
+/.idea/
+# datoteka s tajnama
+.env
+# iznimka (negacija) – mora biti nakon pravila koja je ignoriraju
+!build/IMPORTANT.log
